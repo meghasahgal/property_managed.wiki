@@ -1,6 +1,6 @@
 ## User
 - User profiles can be retrieved
- * GET **api/users**
+  * GET **api/users**
 - User can create their profile based on user id
  * POST **api/users**
 - Logged in user can edit their profile based on user id
