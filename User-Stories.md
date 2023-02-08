@@ -23,4 +23,7 @@
 * Users and Property Managers can edit or delete their messages
 
 ### Property Managers can accept leads from interested users to manage their properties.
-* 
+* If a user expresses interest in finding a property manager in the location requested, the property manager can accept or reject this lead.
+
+### Property Managers can pay for the leads accepted in order to start a job. 
+* If a user accepts a lead, s/he/them can create/edit or delete a credit card to apply towards payment to Managed 
