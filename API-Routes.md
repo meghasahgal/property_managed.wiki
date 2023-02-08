@@ -1,11 +1,11 @@
-## User
-- User profiles can be retrieved
+## User / Property Manager
+- Property Manager profiles can be retrieved
   * GET **api/users**
-- User can create their profile based on user id
+- Property Manager can create their profile based on user id
   * POST **api/users**
-- Logged in user can edit their profile based on user id
+- Logged in property manager can edit his/her/their profile based on user id
   * PUT **api/users/:id**
-- Logged in user can delete their profile based on user id
+- Logged in property manager can delete his/her/their profile based on user id
   * DELETE **api/users/:id**
 - User can post a review on a property manager
   * POST **api/users/:id/reviews**
